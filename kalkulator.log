@@ -1,0 +1,71 @@
+2026-03-31 10:56:33,366 | INFO | root | Mno�� 2.00 i 10.00
+2026-03-31 11:35:04,076 [DEBUG] Start programu kalkulator
+2026-03-31 11:35:17,355 [DEBUG] Wybrana operacja: 1
+2026-03-31 11:35:21,196 [DEBUG] Wczytane warto�ci (string): a=5, b=7
+2026-03-31 11:35:21,196 [DEBUG] Przekonwertowane na float: a=5.0, b=7.0
+2026-03-31 11:35:21,196 [INFO] Dodaj� 5.00 i 7.00
+2026-03-31 11:35:21,197 [DEBUG] Wykonuj� operacj� dodawania
+2026-03-31 11:35:21,197 [DEBUG] Wynik surowy: 12.0
+2026-03-31 11:35:21,197 [DEBUG] Koniec programu
+2026-03-31 11:44:41,763 [DEBUG] Start programu kalkulator
+2026-03-31 11:44:49,330 [DEBUG] Wybrana operacja: 1
+2026-03-31 11:44:52,428 [DEBUG] Wczytane wartości (string): a=5, b=3
+2026-03-31 11:44:52,429 [DEBUG] Przekonwertowane na float: a=5.0, b=3.0
+2026-03-31 11:44:52,429 [INFO] Dodaję 5.00 i 3.00
+2026-03-31 11:44:52,430 [DEBUG] Wykonuję operację dodawania
+2026-03-31 11:44:52,430 [DEBUG] Wynik: 8.0
+2026-03-31 11:44:52,431 [DEBUG] Koniec programu
+2026-03-31 11:48:00,752 [DEBUG] Start programu kalkulator
+2026-03-31 11:48:07,536 [DEBUG] Wybrana operacja: 3
+2026-03-31 11:48:13,915 [DEBUG] Wczytane wartości (string): a=1, b=2
+2026-03-31 11:48:13,916 [DEBUG] Przekonwertowane na float: a=1.0, b=2.0
+2026-03-31 11:48:13,916 [INFO] Mnożę 1.00 i 2.00
+2026-03-31 11:48:13,917 [DEBUG] Wykonuję operację mnożenia
+2026-03-31 11:48:13,917 [DEBUG] Wynik: 2.0
+2026-03-31 11:48:13,918 [DEBUG] Koniec programu
+2026-03-31 11:48:27,931 [DEBUG] Start programu kalkulator
+2026-03-31 11:48:28,983 [DEBUG] Wybrana operacja: 2
+2026-03-31 11:48:30,498 [DEBUG] Wczytane wartości (string): a=2, b=2
+2026-03-31 11:48:30,498 [DEBUG] Przekonwertowane na float: a=2.0, b=2.0
+2026-03-31 11:48:30,499 [INFO] Odejmuję 2.00 i 2.00
+2026-03-31 11:48:30,500 [DEBUG] Wykonuję operację odejmowania
+2026-03-31 11:48:30,500 [DEBUG] Wynik: 0.0
+2026-03-31 11:48:30,501 [DEBUG] Koniec programu
+2026-03-31 12:06:22,549 [DEBUG] Start programu kalkulator
+2026-03-31 12:06:24,021 [DEBUG] Wybrana operacja: 2
+2026-03-31 12:06:25,479 [DEBUG] Wczytane wartości (string): a=3, b=3
+2026-03-31 12:06:25,480 [DEBUG] Przekonwertowane na float: a=3.0, b=3.0
+2026-03-31 12:06:25,480 [INFO] Odejmuję 3.00 i 3.00
+2026-03-31 12:06:25,481 [DEBUG] Wykonuję operację odejmowania
+2026-03-31 12:06:25,481 [DEBUG] Wynik: 0.0
+2026-03-31 12:06:25,482 [DEBUG] Koniec programu
+Mnożę [4.0, 2.0, 1.0]
+2026-03-31 19:27:08,228 [DEBUG] Start programu kalkulator
+2026-03-31 19:27:24,626 [DEBUG] Wybrana operacja: 3
+2026-03-31 19:27:32,694 [DEBUG] Wczytane wartości (string): a=7, b=8
+2026-03-31 19:27:32,695 [DEBUG] Przekonwertowane na float: a=7.0, b=8.0
+2026-03-31 19:27:32,695 [INFO] Mnożę 7.00 i 8.00
+2026-03-31 19:27:32,696 [DEBUG] Wykonuję operację mnożenia
+2026-03-31 19:27:32,696 [DEBUG] Wynik: 56.0
+2026-03-31 19:27:32,697 [DEBUG] Koniec programu
+2026-03-31 19:29:59,715 [DEBUG] Start programu kalkulator
+2026-03-31 19:30:03,405 [DEBUG] Wybrana operacja: 9
+2026-03-31 19:30:09,698 [DEBUG] Wczytane wartości (string): a=9, b=9
+2026-03-31 19:30:09,699 [DEBUG] Przekonwertowane na float: a=9.0, b=9.0
+2026-03-31 19:30:09,699 [ERROR] Niepoprawny wybór operacji
+2026-03-31 19:30:39,547 [DEBUG] Start programu kalkulator
+2026-03-31 19:30:42,195 [DEBUG] Wybrana operacja: p
+2026-03-31 19:30:48,312 [DEBUG] Wczytane wartości (string): a=9 , b= 
+2026-03-31 19:31:08,919 [DEBUG] Start programu kalkulator
+2026-03-31 19:31:18,335 [DEBUG] Wybrana operacja: 5
+2026-03-31 19:31:21,045 [DEBUG] Wczytane wartości (string): a=6, b=7
+2026-03-31 19:31:21,046 [DEBUG] Przekonwertowane na float: a=6.0, b=7.0
+2026-03-31 19:31:21,046 [ERROR] Niepoprawny wybór operacji - możliwe wartości: 1, 2, 3, 4
+2026-03-31 19:31:45,397 [DEBUG] Start programu kalkulator
+2026-03-31 19:31:48,853 [DEBUG] Wybrana operacja: 2
+2026-03-31 19:31:53,056 [DEBUG] Wczytane wartości (string): a=78, b=89
+2026-03-31 19:31:53,057 [DEBUG] Przekonwertowane na float: a=78.0, b=89.0
+2026-03-31 19:31:53,058 [INFO] Odejmuję 78.00 i 89.00
+2026-03-31 19:31:53,058 [DEBUG] Wykonuję operację odejmowania
+2026-03-31 19:31:53,059 [DEBUG] Wynik: -11.0
+2026-03-31 19:31:53,059 [DEBUG] Koniec programu

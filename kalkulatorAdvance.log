@@ -1,0 +1,12 @@
+Mnożę [1.0, 2.0, 3.0]
+Wybrana operacja: 6
+Wybrana operacja: 3 4 5
+Wybrana operacja: 8
+Niepoprawny wybór operacji
+2026-03-31 19:25:10,796 [INFO] Wybrana operacja: 9
+2026-03-31 19:25:13,661 [ERROR] Niepoprawny wybór operacji
+2026-03-31 19:25:58,490 [INFO] Wybrana operacja: 0
+2026-03-31 19:26:01,772 [ERROR] Niepoprawny wybór operacji - możliwe wartości: 1, 2, 3, 4
+2026-03-31 19:26:21,499 [INFO] Wybrana operacja: 2
+2026-03-31 19:26:27,397 [INFO] Odejmuję [90.0, 90.0, 90.0]
+2026-03-31 19:26:27,398 [INFO] Wynik: -90.00

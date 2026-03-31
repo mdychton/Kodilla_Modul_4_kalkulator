@@ -1,0 +1,91 @@
+2026-03-31 11:10:15,876 [DEBUG] Start programu
+2026-03-31 11:10:15,876 [DEBUG] Pobieranie operacji od u¿ytkownika
+2026-03-31 11:10:20,644 [DEBUG] Wczytano wartoœæ (string): 14
+2026-03-31 11:10:20,644 [DEBUG] Przekonwertowano na float: 14.0
+2026-03-31 11:10:23,342 [DEBUG] Wczytano wartoœæ (string): 0.1
+2026-03-31 11:10:23,342 [DEBUG] Przekonwertowano na float: 0.1
+2026-03-31 11:10:23,343 [DEBUG] Start obliczeñ: operation=1, a=14.0, b=0.1
+2026-03-31 11:10:23,343 [INFO] Dodajê 14.00 i 0.10
+2026-03-31 11:10:23,343 [DEBUG] Wyœwietlanie wyniku: 14.1
+2026-03-31 11:10:23,343 [DEBUG] Koniec programu
+2026-03-31 11:10:45,095 [DEBUG] Start programu
+2026-03-31 11:10:45,095 [DEBUG] Pobieranie operacji od u¿ytkownika
+2026-03-31 11:10:49,659 [DEBUG] Wczytano wartoœæ (string): 2
+2026-03-31 11:10:49,659 [DEBUG] Przekonwertowano na float: 2.0
+2026-03-31 11:10:50,627 [DEBUG] Wczytano wartoœæ (string): 5
+2026-03-31 11:10:50,627 [DEBUG] Przekonwertowano na float: 5.0
+2026-03-31 11:10:50,628 [DEBUG] Start obliczeñ: operation=5, a=2.0, b=5.0
+2026-03-31 11:10:50,628 [ERROR] Niepoprawna operacja
+2026-03-31 11:10:50,629 [DEBUG] Koniec programu
+2026-03-31 11:11:10,228 [DEBUG] Start programu
+2026-03-31 11:11:10,229 [DEBUG] Pobieranie operacji od u¿ytkownika
+2026-03-31 11:11:17,040 [DEBUG] Wczytano wartoœæ (string): a
+2026-03-31 11:11:24,403 [DEBUG] Start programu
+2026-03-31 11:11:24,404 [DEBUG] Pobieranie operacji od u¿ytkownika
+2026-03-31 11:11:28,173 [DEBUG] Wczytano wartoœæ (string): 6
+2026-03-31 11:11:28,173 [DEBUG] Przekonwertowano na float: 6.0
+2026-03-31 11:11:29,694 [DEBUG] Wczytano wartoœæ (string): 2
+2026-03-31 11:11:29,694 [DEBUG] Przekonwertowano na float: 2.0
+2026-03-31 11:11:29,694 [DEBUG] Start obliczeñ: operation=3, a=6.0, b=2.0
+2026-03-31 11:11:29,694 [INFO] Mno¿ê 6.00 i 2.00
+2026-03-31 11:11:29,694 [DEBUG] Wyœwietlanie wyniku: 12.0
+2026-03-31 11:11:29,695 [DEBUG] Koniec programu
+2026-03-31 11:12:19,250 [DEBUG] Start programu
+2026-03-31 11:12:19,250 [DEBUG] Pobieranie operacji od u¿ytkownika
+2026-03-31 11:12:21,751 [DEBUG] Wczytano wartoœæ (string): 3
+2026-03-31 11:12:21,752 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 11:12:22,265 [DEBUG] Wczytano wartoœæ (string): 2
+2026-03-31 11:12:22,265 [DEBUG] Przekonwertowano na float: 2.0
+2026-03-31 11:12:22,265 [DEBUG] Start obliczeñ: operation=3, a=3.0, b=2.0
+2026-03-31 11:12:22,265 [INFO] Mno¿ê 3.00 i 2.00
+2026-03-31 11:12:22,265 [DEBUG] Wyœwietlanie wyniku: 6.0
+2026-03-31 11:12:22,266 [DEBUG] Koniec programu
+2026-03-31 11:21:34,990 [DEBUG] Start programu
+2026-03-31 11:21:34,990 [DEBUG] Pobieranie operacji od u¿ytkownika
+2026-03-31 11:21:40,992 [DEBUG] Wczytano wartoœæ (string): 3
+2026-03-31 11:21:40,992 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 11:21:42,449 [DEBUG] Wczytano wartoœæ (string): 3
+2026-03-31 11:21:42,449 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 11:21:42,449 [DEBUG] Start obliczeñ: operation=3, a=3.0, b=3.0
+2026-03-31 11:21:42,449 [INFO] Mno¿ê 3.00 i 3.00
+2026-03-31 11:21:42,449 [DEBUG] Wyœwietlanie wyniku: 9.0
+2026-03-31 11:21:42,450 [DEBUG] Koniec programu
+2026-03-31 19:34:26,293 [DEBUG] Start programu
+2026-03-31 19:34:26,294 [DEBUG] Pobieranie operacji od uÅ¼ytkownika
+2026-03-31 19:34:30,579 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 5
+2026-03-31 19:34:30,579 [DEBUG] Przekonwertowano na float: 5.0
+2026-03-31 19:34:31,339 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 5
+2026-03-31 19:34:31,339 [DEBUG] Przekonwertowano na float: 5.0
+2026-03-31 19:34:31,339 [DEBUG] Start obliczeÅ„: operation=5, a=5.0, b=5.0
+2026-03-31 19:34:31,339 [ERROR] Niepoprawna operacja
+2026-03-31 19:34:31,340 [DEBUG] Koniec programu
+2026-03-31 19:42:31,316 [DEBUG] Start programu
+2026-03-31 19:42:31,316 [DEBUG] Pobieranie operacji od uÅ¼ytkownika
+2026-03-31 19:42:33,725 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 3
+2026-03-31 19:42:33,725 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 19:42:34,608 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 3
+2026-03-31 19:42:34,608 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 19:42:34,608 [DEBUG] Start obliczeÅ„: operation=2, a=3.0, b=3.0
+2026-03-31 19:42:34,608 [INFO] OdejmujÄ™ 3.00 i 3.00
+2026-03-31 19:42:34,608 [DEBUG] WyÅ›wietlanie wyniku: 0.0
+2026-03-31 19:42:34,609 [DEBUG] Koniec programu
+2026-03-31 19:46:08,865 [DEBUG] Start programu
+2026-03-31 19:46:08,865 [DEBUG] Pobieranie operacji od uÅ¼ytkownika
+2026-03-31 19:46:14,181 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 3
+2026-03-31 19:46:14,181 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 19:46:15,445 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 2
+2026-03-31 19:46:15,446 [DEBUG] Przekonwertowano na float: 2.0
+2026-03-31 19:46:15,446 [DEBUG] Start obliczeÅ„: operation=2, a=3.0, b=2.0
+2026-03-31 19:46:15,446 [INFO] OdejmujÄ™ 3.00 i 2.00
+2026-03-31 19:46:15,446 [DEBUG] WyÅ›wietlanie wyniku: 1.0
+2026-03-31 19:46:15,446 [DEBUG] Koniec programu
+2026-03-31 19:46:43,736 [DEBUG] Start programu
+2026-03-31 19:46:43,736 [DEBUG] Pobieranie operacji od uÅ¼ytkownika
+2026-03-31 19:46:46,844 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 2
+2026-03-31 19:46:46,844 [DEBUG] Przekonwertowano na float: 2.0
+2026-03-31 19:46:47,643 [DEBUG] Wczytano wartoÅ›Ä‡ (string): 3
+2026-03-31 19:46:47,643 [DEBUG] Przekonwertowano na float: 3.0
+2026-03-31 19:46:47,643 [DEBUG] Start obliczeÅ„: operation=6, a=2.0, b=3.0
+2026-03-31 19:46:47,643 [ERROR] Niepoprawna operacja - moÅ¼liwe wartoÅ›ci: 1, 2, 3, 4
+2026-03-31 19:46:47,643 [ERROR] Nie moÅ¼na wyÅ›wietliÄ‡ wyniku - brak wartoÅ›ci
+2026-03-31 19:46:47,644 [DEBUG] Koniec programu
